@@ -1,0 +1,9 @@
+[
+    {
+        "book_id": "101",
+        "title": "Python",
+        "author": "sandesh",
+        "year": "2026",
+        "available": true
+    }
+]
